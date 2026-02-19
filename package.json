@@ -1,0 +1,14 @@
+{
+  "name": "universal-deliver",
+  "version": "1.0.0",
+  "description": "Universal message delivery skill for Agent platforms. Supports Email, Feishu, DingTalk, WeCom, WhatsApp, Telegram, Discord, and Generic Webhook.",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node scripts/delivery.test.js"
+  },
+  "optionalDependencies": {
+    "nodemailer": "^6.10.1"
+  }
+}
