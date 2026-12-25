@@ -10,5 +10,6 @@
   },
   "optionalDependencies": {
     "nodemailer": "^6.10.1"
-  }
+  },
+  "license": "LicenseRef-MITNC-1.0"
 }

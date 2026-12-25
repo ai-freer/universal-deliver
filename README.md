@@ -223,4 +223,6 @@ payload 原样 POST，不做转换。
 
 ## License
 
-MIT
+本项目采用 [MITNC-1.0](LICENSE)（MIT + NO CLAUDE License）授权。完整文本见仓库根目录 [`LICENSE`](LICENSE)，规范文本见 [MITNC v1.0](https://github.com/the-shop/mitnc/blob/v1.0/LICENSE)。
+
+`SPDX-License-Identifier: LicenseRef-MITNC-1.0`

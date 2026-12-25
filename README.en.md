@@ -223,4 +223,6 @@ All credentials can be injected via a `.env` file. See [.env.example](.env.examp
 
 ## License
 
-MIT
+This project is licensed under [MITNC-1.0](LICENSE) (MIT + NO CLAUDE License). See the root [`LICENSE`](LICENSE) file. Canonical text: [MITNC v1.0](https://github.com/the-shop/mitnc/blob/v1.0/LICENSE).
+
+`SPDX-License-Identifier: LicenseRef-MITNC-1.0`
