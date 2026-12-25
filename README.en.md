@@ -223,4 +223,4 @@ All credentials can be injected via a `.env` file. See [.env.example](.env.examp
 
 ## License
 
-MIT
+[MITNC-1.0](LICENSE) (MIT + NO CLAUDE License v1.0). See [LICENSE](LICENSE) for the full text, and [the-shop/mitnc v1.0](https://github.com/the-shop/mitnc/blob/v1.0/LICENSE) for the canonical text.
