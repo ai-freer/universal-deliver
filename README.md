@@ -223,4 +223,4 @@ payload 原样 POST，不做转换。
 
 ## License
 
-MIT
+[MITNC-1.0](LICENSE)（MIT + NO CLAUDE License v1.0）。全文见 [LICENSE](LICENSE)，规范文本见 [the-shop/mitnc v1.0](https://github.com/the-shop/mitnc/blob/v1.0/LICENSE)。
